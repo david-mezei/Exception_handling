@@ -7,4 +7,4 @@ for i in range(1, 4):
             break    
         except ValueError as e:
             print(f"{e}\nKérlek számot adj meg!")
-    print(szamok_listaja)
+print(szamok_listaja)
